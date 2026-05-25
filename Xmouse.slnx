@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Xmouse.App/Xmouse.App.csproj" />
+    <Project Path="src/Xmouse.Core/Xmouse.Core.csproj" />
+    <Project Path="src/Xmouse.Native/Xmouse.Native.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Xmouse.Core.Tests/Xmouse.Core.Tests.csproj" />
+  </Folder>
+</Solution>
